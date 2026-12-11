@@ -10,7 +10,7 @@
     "ios": {
       "icon": "./assets/expo.icon"
     },
-    "android": {"android": { "package": "com.group5.studymate" },
+    "android": { "package": "com.group5.studymate" },
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -39,4 +39,4 @@
       "reactCompiler": true
     }
   }
-}
+
